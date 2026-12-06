@@ -1,0 +1,20 @@
+{
+  "signal_start": "2016-01-04",
+  "last_open": "2017-09-01",
+  "one_way_cost_bps": 5.0,
+  "evaluation_assets": 30,
+  "hold_sessions": 3,
+  "lookback_sessions": 60,
+  "price_sha256": "960d18998b364fbaf427936aa487885355db597dadd82aaabe3373235fea8e41",
+  "event_sha256": "8c3861c508dac6524f1cd7370df036fcbe9fb6fca275ce679c2302b2cd64f749",
+  "scored_holdout_rows_by_event": {
+    "unclassified": 12209,
+    "other": 414,
+    "earnings": 7
+  },
+  "mean_daily_net_difference_bps": -1.139319973086295,
+  "paired_95pct_interval_bps": [
+    -2.584204959922419,
+    0.24024754628057382
+  ]
+}
